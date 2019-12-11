@@ -5,3 +5,5 @@ Arduino NANO ir maza, pilnīga, "bread-boardam" draudzīga mikroshēma, kuras pa
 Atmega328P ir Augstas veiktspējas mikroshēma ar 8-bit AVR RISC tipa mikrokontrolieri
 
 ## Vairāk informācijas par Atmega328P šeit -> https://www.microchip.com/wwwproducts/en/ATmega328p
+
+## Kāda ir Arduino NANO specifikācija?
