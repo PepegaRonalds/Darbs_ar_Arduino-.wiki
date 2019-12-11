@@ -1,1 +1,1 @@
-![](Darbs_ar_Arduino-/Arduino.PNG)
+Arduino ir elektrisko , interaktīvo priekšmetu programmēšanas un prototipēšanas platforma, ko var izmantot jebkurš
