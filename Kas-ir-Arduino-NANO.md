@@ -6,11 +6,11 @@ Atmega328P ir Augstas veiktspējas mikroshēma ar 8-bit AVR RISC tipa mikrokontr
 
 ## Vairāk informācijas par Atmega328P šeit -> https://www.microchip.com/wwwproducts/en/ATmega328p
 
-## Kāda ir Arduino NANO specifikācija?
+## Kāda ir Arduino NANO:
 
 Specifikācijas
 
-    28 kontaktu AVR mikrokontrolleris            Vairāk info :https://www.futurlec.com/Atmel/ATMEGA328P-PUpr.shtml
+    28 kontaktu AVR mikrokontrolleris
     Zibatmiņas programmas atmiņa: 32 kbaiti
     EEPROM datu atmiņa: 1 kt
     SRAM datu atmiņa: 2 kt
@@ -18,3 +18,4 @@ Specifikācijas
     PWM: seši kanāli
     RTC: Jā, ar atsevišķu oscilatoru
     USART: Jā
+
