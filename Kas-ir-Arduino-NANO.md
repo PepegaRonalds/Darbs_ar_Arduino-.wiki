@@ -1,8 +1,8 @@
-Arduino NANO ir maza, pilnīga, "bread-boardam" draudzīga mikroshēma, kuras pamatā ir ATmega328P
+Arduino Nano ir īpaši maza, vienkārša I / O platformas bāze ar atvērto kodu. Salīdzinot ar iepriekšējo USB versiju Arduino Diecimila, Arduino Nano ir lielas priekšrocības izmēros.Nano pamatā ir ATmega328P
 
 # Bet kas ir ATmega328P?
 
-Atmega328P ir Augstas veiktspējas mikroshēma ar 8-bit AVR RISC tipa mikrokontrolieri
+Atmega328P ir Augstas veiktspējas mikroshēma ar 8-bit AVR RISC tipa mikrokontrolieris
 
 ## Vairāk informācijas par Atmega328P šeit -> https://www.microchip.com/wwwproducts/en/ATmega328p
 
@@ -10,12 +10,28 @@ Atmega328P ir Augstas veiktspējas mikroshēma ar 8-bit AVR RISC tipa mikrokontr
 
 Specifikācijas
 
-    28 kontaktu AVR mikrokontrolleris
-    Zibatmiņas programmas atmiņa: 32 kbaiti
-    EEPROM datu atmiņa: 1 kt
-    SRAM datu atmiņa: 2 kt
-    I / O tapas: 23
-    PWM: seši kanāli
-    RTC: Jā, ar atsevišķu oscilatoru
-    USART: Jā
 
+    Microcontroller ATmega328 
+    Operating Voltage (logic level): 5 V 
+    Input Voltage (Recommended): 7-12 V 
+    Input Voltage (limits): 6-20 V 
+    Digital I/O Pins : 14 (of which 6 provide PWM Output) 
+    Analog Input Pins: 8 
+    DC Current per I/O Pin: 40 mA 
+    Flash Memory 32 KB (ATmega328) of which 2 KB used by bootloader 
+    SRAM: 2 KB (ATmega328) 
+    EEPROM: 1 KB (ATmega328) 
+    Clock Speed: 16 MHz 
+    Measurements: 0.73" x 1.70" 
+
+Shēma 
+
+    [IMG not found]
+
+Komponentes
+    -Mikrokontrolieris ATMEGA328P
+    -Mini USB ligzda
+    -Analogā atsauces digitālā tapa 13
+    -3.3V Izeja
+    -Restartēšanas poga????
+     
