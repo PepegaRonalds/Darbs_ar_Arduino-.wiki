@@ -1,1 +1,0 @@
-Arduino ir elektrisko , interaktīvo priekšmetu programmēšanas un prototipēšanas platforma, ko var izmantot jebkurš
