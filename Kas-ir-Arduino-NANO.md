@@ -11,8 +11,7 @@ Atmega328P ir Augstas veiktspējas mikroshēma ar 8-bit AVR RISC tipa mikrokontr
 ## Kāda ir Arduino NANO:
 
 Specifikācijas
-
-
+ 
     Microcontroller ATmega328 
     Operating Voltage (logic level): 5 V 
     Input Voltage (Recommended): 7-12 V 
@@ -36,4 +35,7 @@ Komponentes
     -Analogā atsauces digitālā tapa 13
     -3.3V Izeja
     -Restartēšanas poga????
-     
+
+# Kas ir I/O pin?
+
+I/O Pin ir Input/Output sistēma kas aktivizē(triggero eventu) kad cauriet dati      
