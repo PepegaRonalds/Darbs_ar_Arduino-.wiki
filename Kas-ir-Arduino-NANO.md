@@ -1,5 +1,7 @@
 Arduino Nano ir īpaši maza, vienkārša I / O platformas bāze ar atvērto kodu. Salīdzinot ar iepriekšējo USB versiju Arduino Diecimila, Arduino Nano ir lielas priekšrocības izmēros.Nano pamatā ir ATmega328P
 
+![](https://www.google.lv/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjn4NnVv6_mAhWKlIsKHR2gB-AQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.jsumo.com%2Farduino-nano-rev3-atmega328p-clone&psig=AOvVaw3ipOzoCaNgL9E23sC1ma1s&ust=1576219037005865)
+
 # Bet kas ir ATmega328P?
 
 Atmega328P ir Augstas veiktspējas mikroshēma ar 8-bit AVR RISC tipa mikrokontrolieris
