@@ -1,1 +1,0 @@
-ATMEGA328 ir "vienas-mikroshemas" mikrokontrolieris kuru uztaisija Atmel (megaAVR) kas ir pazīstams kā pusvadītāju ražošanas uzņēmums
