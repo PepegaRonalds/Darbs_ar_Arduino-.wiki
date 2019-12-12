@@ -6,7 +6,7 @@ Ir 2 veidi kā strādāt ar šo programmēšanas platofrmu
 vai
 -Nolādēt Arduino Arduino Desktop IDE
 
-#Kā iemācīties strādāt?
+# Kā iemācīties strādāt?
 
 Kad ie-instalē arduino , viņs parādīs tutorialu ko kas dara
 
